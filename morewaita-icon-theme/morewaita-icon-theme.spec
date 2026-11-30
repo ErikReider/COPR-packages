@@ -1,5 +1,5 @@
 Name:       morewaita-icon-theme
-Version:    49
+Version:    50.1
 Release:    1%{?dist}
 Summary:    An expanded Adwaita-styled companion icon theme with extra icons
 License:    GPL-3.0-or-later
